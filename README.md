@@ -293,11 +293,3 @@ Key settings can be modified in `src/config.py`:
 4. Add tests for new functionality
 5. Run the test suite
 6. Submit a pull request
-
-## License
-
-[Add your license information here]
-
-## Support
-
-For issues and questions, please [create an issue](link-to-issues) in the repository. 
